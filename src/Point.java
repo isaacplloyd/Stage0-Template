@@ -30,6 +30,22 @@ public class Point {
         return this.y;
     }
 
+    //Add two points
+    public Point plus(Point other) {
+        return new Point(this.x + other.x, this.y + other.y);
+    }
+
+    //Subract two points (gives back a vector between the two points)
+    public Point minus(Point other){
+        return new Point(this.x - other.x, this.y - other.y);
+    }
+
+    //Find distance from origin
+    public double norm() {
+        double sumOfSquares = this.x*this.x + this.y*this.y;
+        return Math.sqrt(sumOfSquares);
+    }
+
     public static void main() {
         // Create two `Point` objects: one representing the point (2, 5) and stored
         // in the variable `pointOne`, and the other representing the point (3, 0)
